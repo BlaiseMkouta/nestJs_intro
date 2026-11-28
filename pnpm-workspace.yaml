@@ -1,0 +1,5 @@
+allowBuilds:
+  '@prisma/engines': true
+  brcrypt: false
+  esbuild: true
+  prisma: true
